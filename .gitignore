@@ -1,0 +1,6 @@
+# Build output – never commit, the finished app goes to GitHub Releases
+.build/
+build/
+.DS_Store
+*.xcodeproj/xcuserdata/
+.swiftpm/
